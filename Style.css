@@ -1,23 +1,35 @@
 body{
-background-color:brown;
+background:linear-gradient(blueviolet,white);
+background-image: url("https://images8.alphacoders.com/103/1031470.jpg");
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: cover;
 }
 
 h1{
-    color:blueviolet;
+    color:rgb(226, 43, 43);
     font-family: "press Start 2p";
     text-align: center;
 }
 p{
-    color: green;
+    color: rgb(128, 0, 119);
 }
 
 .even{
     text-align: left;
-    color:cornflowerblue;
+    color:rgb(178, 57, 231);
+    border-style: solid;
+    border-width: 6px;
+
 }
 
 .odd{
     text-align: right;
-    color: antiquewhite;
+    color: rgb(232, 77, 206);
+    border-style: solid;
     font-family:"consolas",sans-serif;
+    border-width: 8px;
+    border-color:bisque;
+    border-radius: 10px;
+    padding: 5px;
 }
