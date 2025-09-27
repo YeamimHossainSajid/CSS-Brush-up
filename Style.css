@@ -4,6 +4,8 @@ background-color:brown;
 
 h1{
     color:blueviolet;
+    font-family: "press Start 2p";
+    text-align: center;
 }
 p{
     color: green;
@@ -17,4 +19,5 @@ p{
 .odd{
     text-align: right;
     color: antiquewhite;
+    font-family:"consolas",sans-serif;
 }
