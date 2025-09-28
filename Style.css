@@ -51,7 +51,7 @@ p{
     border-color: azure;
     border-width: 2px;
     background-color: cornflowerblue;
-    position: absolute;
+    position: static;
     left: 100px;
     right: 100px;
     border-radius: 100px;
@@ -67,7 +67,7 @@ p{
     border-color: rgb(251, 100, 99);
     border-width: 2px;
     background-color: rgb(237, 100, 173);
-    position: relative;
+    position: static;
     left: 50px;
     border-radius: 100px;
     right: 100px;
@@ -80,4 +80,20 @@ p{
  from{left: 100%;}
  to{left:0%;}  
 
+}
+
+.box{
+    background-color: blue;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px;
+    grid-template-rows: 200px 200px 200px 200px;
+    gap: 1em;
+    grid-template-areas: 
+    "box-1 box-2 box-2 box-3"
+    "box-1 box-4 box-5 box-3"
+    
+    ;
 }
