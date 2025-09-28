@@ -20,16 +20,53 @@ p{
     color:rgb(178, 57, 231);
     border-style: solid;
     border-width: 6px;
+    width: 250px;
+    height:250px;
+    background-color: gray;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 20px;
+
 
 }
 
 .odd{
-    text-align: right;
+    text-align: left;
     color: rgb(232, 77, 206);
     border-style: solid;
     font-family:"consolas",sans-serif;
     border-width: 8px;
-    border-color:bisque;
+    background-color: gray;
     border-radius: 10px;
     padding: 5px;
+    margin: 20px;
+    width: 250px;
+    height: 250px;
+}
+
+#box1{
+    height: 200px;
+    width: 200px;
+    border: solid;
+    border-color: azure;
+    border-width: 2px;
+    background-color: cornflowerblue;
+    position: absolute;
+    left: 100px;
+    right: 100px;
+    border-radius: 100px;
+}
+
+#box2{
+    height: 100px;
+    width: 100px;
+    border: solid;
+    border-color: rgb(251, 100, 99);
+    border-width: 2px;
+    background-color: rgb(237, 100, 173);
+    position: relative;
+    left: 50px;
+    border-radius: 100px;
+    right: 100px;
+    top: 50px;
 }
