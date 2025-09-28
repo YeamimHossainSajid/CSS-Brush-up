@@ -1,99 +1,92 @@
 body{
 background:linear-gradient(blueviolet,white);
-background-image: url("https://images8.alphacoders.com/103/1031470.jpg");
+background-image: url("https://wallpapercave.com/wp/wp6773888.jpg");
 background-repeat: no-repeat;
 background-attachment: fixed;
 background-size: cover;
 }
 
-h1{
-    color:rgb(226, 43, 43);
-    font-family: "press Start 2p";
-    text-align: center;
+.navbar{
+    height:50px;
+    width: 80%;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    margin: 0 auto;   
 }
-p{
-    color: rgb(128, 0, 119);
+.a {
+    color: rgb(42, 6, 68);
 }
-
-.even{
-    text-align: left;
-    color:rgb(178, 57, 231);
-    border-style: solid;
-    border-width: 6px;
-    width: 250px;
-    height:250px;
-    background-color: gray;
-    border-radius: 10px;
-    padding: 5px;
-    margin: 20px;
-
-
-}
-
-.odd{
-    text-align: left;
-    color: rgb(232, 77, 206);
-    border-style: solid;
-    font-family:"consolas",sans-serif;
-    border-width: 8px;
-    background-color: gray;
-    border-radius: 10px;
-    padding: 5px;
-    margin: 20px;
-    width: 250px;
-    height: 250px;
-}
-
-#box1{
-    height: 200px;
-    width: 200px;
-    border: solid;
-    border-color: azure;
-    border-width: 2px;
-    background-color: cornflowerblue;
-    position: static;
-    left: 100px;
-    right: 100px;
-    border-radius: 100px;
-        animation: mySlide;
-    animation-duration: 5s;
-    animation-iteration-count: infinite;
-}
-
-#box2{
-    height: 100px;
-    width: 100px;
-    border: solid;
-    border-color: rgb(251, 100, 99);
-    border-width: 2px;
-    background-color: rgb(237, 100, 173);
-    position: static;
-    left: 50px;
-    border-radius: 100px;
-    right: 100px;
-    top: 50px;
-
-
-}
-
-@keyframes mySlide{
- from{left: 100%;}
- to{left:0%;}  
-
-}
-
 .box{
-    background-color: blue;
+background-color: blue;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px;
+    grid-template-rows: 300px 300px 300px 300px;
+    grid-template-areas: 
+     "box1 box2 box3 box4"
+     "box1 box5 box5 box4"
+    ;
+    gap: 15px;
+
+    margin-left: 90px;
+    margin-top: 30px;
+
 }
 
-.grid-container{
-    display: grid;
-    grid-template-columns: 200px 200px 200px 200px;
-    grid-template-rows: 200px 200px 200px 200px;
-    gap: 1em;
-    grid-template-areas: 
-    "box-1 box-2 box-2 box-3"
-    "box-1 box-4 box-5 box-3"
-    
-    ;
+.box1 { 
+    background-image: url('https://i.pinimg.com/736x/32/70/42/3270425600f6bde5b7f8e4a2917a6339.jpg');
+    background-size: cover;
+        background-position:cover;
+    background-repeat: no-repeat;
+       position: relative;
+            border-radius: 20px;
+
+ }
+
+.box2 { background-image: url('https://wallpapers.com/images/hd/one-piece-ace-s-death-900-x-720-wallpaper-z255uhnizpruzmt7.jpg');
+    background-size: cover;
+        background-position:cover;
+    background-repeat: no-repeat;
+       position: relative;
+            border-radius: 20px;
 }
+.box3 { background-image: url('https://c4.wallpaperflare.com/wallpaper/158/724/52/anime-one-piece-monkey-d-luffy-portgas-d-ace-wallpaper-preview.jpg');
+    background-size: cover;
+        background-position:cover;
+    background-repeat: no-repeat;
+       position: relative;
+            border-radius: 20px;
+}
+.box4 { background-image: url('https://wallpapercave.com/wp/wp3911006.jpg'); 
+    background-size: cover;
+        background-position:cover;
+    background-repeat: no-repeat;
+       position: relative;
+        border-radius: 20px;
+}
+.box5 {
+    background-color: rgba(0,0,0,0.4); ;
+    border-radius: 70px;
+ }
+
+#a1{
+    color: red;
+    text-align: center;
+       font-size: 24px;
+    font-weight: bold;
+    
+}
+
+#a2{
+    color:white;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+
